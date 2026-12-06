@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Arquivos gerados
+NotasFiscais.xlsx
+
+# XMLs de notas fiscais podem conter dados pessoais e comerciais
+/nfs/*.xml
